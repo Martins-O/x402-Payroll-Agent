@@ -1,0 +1,13 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  background-color: #01060b;
+}
+
+* {
+  box-sizing: border-box;
+}
